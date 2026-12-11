@@ -19,7 +19,7 @@ There will be no participation fee for the Fest and coffee breaks, lunch, and di
 
 ## Fest Program for Friday, January 15
 
-We meet in CAB G61/11, which is located at Universitätsstrasse 6, in 8092 Zürich, at ETH Zürich's Campus Zentrum.
+We meet in CAB G61, which is located at Universitätsstrasse 6, in 8092 Zürich, at ETH Zürich's Campus Zentrum.
 
 Tentative schedule:
 - **08:30-09:00** -- Welcome Coffee
