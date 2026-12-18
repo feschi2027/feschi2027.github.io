@@ -11,6 +11,7 @@ We meet in CAB G61, which is located at Universitätsstrasse 6, in 8092 Zürich,
 
 ## Tentative schedule
 
+```table
 |-----------------|--------------------------------------|
 | **08:30-09:00** | Welcome Coffee                       |
 | **09:00-10:30** | Session 1: **TBD**                   |
@@ -23,6 +24,7 @@ We meet in CAB G61, which is located at Universitätsstrasse 6, in 8092 Zürich,
 | **16:50-17:00** | Short Break                          |
 | **17:00-17:30** | Session 5: Keynote by David Basin    |
 |-----------------|--------------------------------------|
+```
 
 ## Dinner (ca. 18:30)
 
