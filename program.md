@@ -29,9 +29,9 @@ Talks are 10 min + 2 min questions, except those marked as 5 min talks.
 .tg .tg-gc10{border-width:1px}
 .tg .tg-bk6j{border-width:1px 1px 0;text-align:right}
 .tg .tg-6171{border-width:1px 1px 0}
+.tg .tg-g3ow{border-width:0 1px;font-weight:bold}
 .tg .tg-3wie{border-width:0 1px;text-align:right;vertical-align:bottom}
 .tg .tg-kc8g{border-width:0 1px;vertical-align:bottom}
-.tg .tg-g3ow{border-width:0 1px;font-weight:bold}
 </style>
 <table class="tg" style="table-layout:fixed;width:499px"><colgroup>
 <col style="width:50px">
@@ -104,9 +104,9 @@ Talks are 10 min + 2 min questions, except those marked as 5 min talks.
     <td class="tg-smvg">Control Flow Trace Recording for Debugging, Testing, and <span style="font-style:var(--vg-font-style)">Partial Verification</span></td>
   </tr>
   <tr>
-    <td class="tg-3wie">4</td>
+    <td class="tg-tk5q">4</td>
     <td class="tg-smvg"><span style="font-weight:bold;font-style:normal">Stefan Hallerstede</span><span style="font-style:normal">, Robby and John Hatcliff</span></td>
-    <td class="tg-kc8g">Verification by Programming</td>
+    <td class="tg-smvg">Verification by Programming</td>
   </tr>
   <tr>
     <td class="tg-tk5q">5</td>
