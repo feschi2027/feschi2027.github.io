@@ -32,10 +32,10 @@ Talks are 10 min + 2 min questions, except those marked as 5 min talks.
 .tg .tg-ypnk{border-width:1px;font-weight:bold}
 .tg .tg-gc10{border-width:1px}
 </style>
-<table class="tg" style="table-layout:fixed;width:646px"><colgroup>
+<table class="tg" style="table-layout:fixed;width:499px"><colgroup>
 <col style="width:50px">
-<col style="width:253px">
-<col style="width:343px">
+<col style="width:171px">
+<col style="width:278px">
 </colgroup>
 <thead>
   <tr>
