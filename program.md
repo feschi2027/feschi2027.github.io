@@ -1,8 +1,9 @@
 ---
-title: "Fest Workshop Program for Friday, January 15"
+title: "Fest Workshop Program"
 layout: default
 ---
 
+# Fest Workshop Program (Friday, January 15, 2027)
 
 ## Location
 
