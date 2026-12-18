@@ -11,6 +11,8 @@ The Workshop takes place on **Fri Jan 15, 2027**. We meet in **CAB G61**, which 
 
 ## Tentative schedule
 
+Talks are 10 min + 2 min questions, except those marked as 5 min talks.
+
 <style>
 .tg{border-collapse:collapse}
 .tg td{border:0 solid black;font-family:Arial, sans-serif;font-size:14px;overflow:hidden;padding:10px 5px;
