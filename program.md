@@ -1,13 +1,13 @@
 ---
-title: "Fest Program"
+title: "Fest Workshop Program"
 layout: default
 ---
 
-# Fest Program (Fri Jan 15, 2027)
+# Fest Workshop Program
 
-## Location
+## Time and Location
 
-We meet in CAB G61, which is located at Universitätsstrasse 6, in 8092 Zürich, at ETH Zürich's Campus Zentrum.
+The Workshop takes place on **Fri Jan 15, 2027**. We meet in **CAB G61**, which is located at Universitätsstrasse 6 in 8092 Zürich, at ETH Zürich's Campus Zentrum.
 
 ## Tentative schedule
 
@@ -21,13 +21,12 @@ We meet in CAB G61, which is located at Universitätsstrasse 6, in 8092 Zürich,
 .tg .tg-3max{border-width:1px 1px 0;vertical-align:bottom}
 .tg .tg-tk5q{border-width:0 1px;text-align:right}
 .tg .tg-smvg{border-width:0 1px}
-.tg .tg-g3ow{border-width:0 1px;font-weight:bold}
 .tg .tg-j66l{border-width:0 1px 1px}
 .tg .tg-bk6j{border-width:1px 1px 0;text-align:right}
 .tg .tg-6171{border-width:1px 1px 0}
 .tg .tg-3wie{border-width:0 1px;text-align:right;vertical-align:bottom}
 .tg .tg-kc8g{border-width:0 1px;vertical-align:bottom}
-.tg .tg-itxz{border-width:1px 1px 0;font-weight:bold}
+.tg .tg-g3ow{border-width:0 1px;font-weight:bold}
 .tg .tg-ypnk{border-width:1px;font-weight:bold}
 .tg .tg-gc10{border-width:1px}
 </style>
@@ -51,21 +50,21 @@ We meet in CAB G61, which is located at Universitätsstrasse 6, in 8092 Zürich,
   <tr>
     <td class="tg-tk5q">2</td>
     <td class="tg-smvg"><span style="font-style:normal">Ioana Boureanu and</span> <span style="font-weight:bold;font-style:normal">Steve Schneider</span></td>
-    <td class="tg-smvg">The Lasting Influence of David Basin’s Paper "Lazy<br>infinite-state analysis of security protocols"</td>
+    <td class="tg-smvg">The Lasting Influence of David Basin’s Paper "Lazy <span style="font-style:var(--vg-font-style)">infinite-state analysis of security protocols"</span></td>
   </tr>
   <tr>
     <td class="tg-tk5q">3</td>
-    <td class="tg-g3ow"><span style="font-weight:bold;font-style:normal">Cas Cremers</span><span style="font-style:normal">, Alexander Dax and Kevin Milner</span></td>
-    <td class="tg-smvg">The Impact of Bad Entropy on Security Protocols:<br>Classification, Automated Analysis, and Mitigations</td>
+    <td class="tg-smvg"><span style="font-weight:bold;font-style:normal">Cas Cremers</span><span style="font-style:normal">, Alexander Dax and Kevin Milner</span></td>
+    <td class="tg-smvg">The Impact of Bad Entropy on Security Protocols: <span style="font-style:var(--vg-font-style)">Classification, Automated Analysis, and Mitigations</span></td>
   </tr>
   <tr>
     <td class="tg-tk5q">4</td>
-    <td class="tg-g3ow"><span style="font-weight:bold;font-style:normal">Santiago Escobar,</span> <span style="font-style:normal">Catherine Meadows and Jose Meseguer</span></td>
+    <td class="tg-smvg"><span style="font-weight:bold;font-style:normal">Santiago Escobar</span><span style="font-style:normal">,</span> <span style="font-style:normal">Catherine Meadows and Jose Meseguer</span></td>
     <td class="tg-smvg">Security Protocol Modeling and Analysis in Maude-NPA</td>
   </tr>
   <tr>
     <td class="tg-tk5q">5</td>
-    <td class="tg-smvg"><span style="font-style:normal">Fabian Hauck, Pedram Hosseyni,</span> <span style="font-weight:bold;font-style:normal">Ralf Küsters, Klaas</span><br><span style="font-weight:bold;font-style:normal">Pruiksma</span><span style="font-style:normal">, Daniel Rausch and Tim Würtele</span></td>
+    <td class="tg-smvg"><span style="font-style:normal">Fabian Hauck, Pedram Hosseyni,</span> <span style="font-weight:bold;font-style:normal">Ralf Küsters, Klaas </span><span style="font-weight:bold">Pruiksma</span>, Daniel Rausch and Tim Würtele</td>
     <td class="tg-smvg">The Philosophy of DY*</td>
   </tr>
   <tr>
@@ -80,21 +79,21 @@ We meet in CAB G61, which is located at Universitätsstrasse 6, in 8092 Zürich,
   <tr>
     <td class="tg-bk6j">1</td>
     <td class="tg-6171">Linard Arquint</td>
-    <td class="tg-6171">GCD: Garbled, Corrected, Demonstrandum - Fixing and Proving<br>Go's Extended GCD Implementation</td>
+    <td class="tg-6171">GCD: Garbled, Corrected, Demonstrandum - Fixing and Proving <span style="font-style:var(--vg-font-style)">Go's Extended GCD Implementation</span></td>
   </tr>
   <tr>
     <td class="tg-tk5q">2</td>
-    <td class="tg-smvg"><span style="font-style:normal">Alexander Bernauer, Rémy Hämmerle, Martin Huschenbett,</span><br><span style="font-style:normal">Moritz Kiefer,</span> <span style="font-weight:bold;font-style:normal">Andreas Lochbihler</span><span style="font-style:normal">, Jussi Mäki, Francesco</span><br><span style="font-style:normal">Mazzoli, Simon Meier, Neil Mitchell, Azul Mota and Ratko G.</span><br><span style="font-style:normal">Veprek</span></td>
-    <td class="tg-smvg">Daml: A Smart Contract Language for Securely Automating<br>Real-World Multi-Party Workflows</td>
+    <td class="tg-smvg"><span style="font-style:normal">Alexander Bernauer, Rémy Hämmerle, Martin Huschenbett, </span>Moritz Kiefer,<span style="font-style:var(--vg-font-style)"> </span><span style="font-weight:bold">Andreas Lochbihler</span>, Jussi Mäki, Francesco Mazzoli, Simon Meier, Neil Mitchell, Azul Mota and Ratko G. Veprek</td>
+    <td class="tg-smvg">Daml: A Smart Contract Language for Securely Automating <span style="font-style:var(--vg-font-style)">Real-World Multi-Party Workflows</span></td>
   </tr>
   <tr>
     <td class="tg-tk5q">3</td>
     <td class="tg-smvg">Reiner Hähnle and Lukas Grätz</td>
-    <td class="tg-smvg">Control Flow Trace Recording for Debugging, Testing, and<br>Partial Verification</td>
+    <td class="tg-smvg">Control Flow Trace Recording for Debugging, Testing, and <span style="font-style:var(--vg-font-style)">Partial Verification</span></td>
   </tr>
   <tr>
     <td class="tg-3wie">4</td>
-    <td class="tg-g3ow"><span style="font-weight:bold;font-style:normal">Stefan Hallerstede</span><span style="font-style:normal">, Robby and John Hatcliff</span></td>
+    <td class="tg-smvg"><span style="font-weight:bold;font-style:normal">Stefan Hallerstede</span><span style="font-style:normal">, Robby and John Hatcliff</span></td>
     <td class="tg-kc8g">Verification by Programming</td>
   </tr>
   <tr>
@@ -105,12 +104,12 @@ We meet in CAB G61, which is located at Universitätsstrasse 6, in 8092 Zürich,
   <tr>
     <td class="tg-tk5q">6</td>
     <td class="tg-smvg"><span style="font-style:normal">Long Gu,</span> <span style="font-weight:bold;font-style:normal">Si Liu</span> <span style="font-style:normal">and Hengfeng Wei</span></td>
-    <td class="tg-smvg">Mechanizing Transactional Anomalous Patterns for Weak<br>Isolation Levels</td>
+    <td class="tg-smvg">Mechanizing Transactional Anomalous Patterns for Weak <span style="font-style:var(--vg-font-style)">Isolation Levels</span></td>
   </tr>
   <tr>
     <td class="tg-tk5q">7</td>
-    <td class="tg-j66l"><span style="font-style:normal">Max Backhaus, Andras Mumm, Sven Wendler,</span> <span style="font-weight:bold;font-style:normal">Erika Abraham</span><span style="font-style:normal">,</span><br><span style="font-style:normal">Joan Espasa and Francesco Leofante</span></td>
-    <td class="tg-j66l">Classical Frameworks for New Challenges: Solving the<br>Inventory Management Problem</td>
+    <td class="tg-j66l"><span style="font-style:normal">Max Backhaus, Andras Mumm, Sven Wendler,</span> <span style="font-weight:bold;font-style:normal">Erika Abraham</span><span style="font-style:normal">, </span>Joan Espasa and Francesco Leofante</td>
+    <td class="tg-j66l">Classical Frameworks for New Challenges: Solving the <span style="font-style:var(--vg-font-style)">Inventory Management Problem</span></td>
   </tr>
   <tr>
     <td class="tg-mlj0"><span style="font-weight:bold">13:30-15:00</span></td>
@@ -152,7 +151,7 @@ We meet in CAB G61, which is located at Universitätsstrasse 6, in 8092 Zürich,
   </tr>
   <tr>
     <td class="tg-bk6j">1</td>
-    <td class="tg-itxz"><span style="font-weight:bold;font-style:normal">Elisavet Kozyri</span><span style="font-style:normal">, Fred Schneider, Marcus Ryan and Marius</span><br><span style="font-style:normal">Ingebrigtsen</span></td>
+    <td class="tg-6171"><span style="font-weight:bold;font-style:normal">Elisavet Kozyri</span><span style="font-style:normal">, Fred Schneider, Marcus Ryan and Marius </span>Ingebrigtsen</td>
     <td class="tg-6171">Defining and Analyzing Flow Phenomena</td>
   </tr>
   <tr>
@@ -167,8 +166,8 @@ We meet in CAB G61, which is located at Universitätsstrasse 6, in 8092 Zürich,
   </tr>
   <tr>
     <td class="tg-tk5q">4</td>
-    <td class="tg-g3ow"><span style="font-weight:bold">Jin Song Dong</span></td>
-    <td class="tg-smvg">Reasoning Beyond LLMs and Life After Superintelligence: <br>The Player and Gatekeeper Era</td>
+    <td class="tg-smvg">Jin Song Dong</td>
+    <td class="tg-smvg">Reasoning Beyond LLMs and Life After Superintelligence: <span style="font-style:var(--vg-font-style)">The Player and Gatekeeper Era</span></td>
   </tr>
   <tr>
     <td class="tg-3wie">5</td>
@@ -186,7 +185,7 @@ We meet in CAB G61, which is located at Universitätsstrasse 6, in 8092 Zürich,
   </tr>
   <tr>
     <td class="tg-gc10"></td>
-    <td class="tg-ypnk"><span style="font-weight:bold">David Basin</span></td>
+    <td class="tg-gc10">David Basin</td>
     <td class="tg-gc10">Keynote</td>
   </tr>
 </tbody>
