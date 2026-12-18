@@ -11,7 +11,7 @@ The Workshop takes place on **Fri Jan 15, 2027**. We meet in **CAB G61**, which 
 
 ## Tentative schedule
 
-Talks are 10 min + 2 min questions, except those marked as 5 min talks.
+Talks are **10 min + 2 min questions**, except those marked as 5 min talks.
 
 <style>
 .tg{border-collapse:collapse}
@@ -100,7 +100,7 @@ Talks are 10 min + 2 min questions, except those marked as 5 min talks.
   </tr>
   <tr>
     <td class="tg-tk5q">3</td>
-    <td class="tg-smvg">Reiner Hähnle and Lukas Grätz</td>
+    <td class="tg-smvg"><span style="font-weight:bold">Reiner Hähnle</span> and Lukas Grätz</td>
     <td class="tg-smvg">Control Flow Trace Recording for Debugging, Testing, and <span style="font-style:var(--vg-font-style)">Partial Verification</span></td>
   </tr>
   <tr>
