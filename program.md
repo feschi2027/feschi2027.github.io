@@ -41,7 +41,7 @@ Talks are 10 min + 2 min questions, except those marked as 5 min talks.
 <thead>
   <tr>
     <th class="tg-mlj0"><span style="font-weight:bold">9:00-10:30</span></th>
-    <th class="tg-ypnk" colspan="2"><span style="font-weight:bold">SESSION 1: Security Protocol Modeling and Verification</span></th>
+    <th class="tg-ypnk" colspan="2"><span style="font-weight:bold">SESSION 1: </span><br><span style="font-weight:bold">Security Protocol Modeling and Verification</span></th>
   </tr>
 </thead>
 <tbody>
@@ -86,7 +86,7 @@ Talks are 10 min + 2 min questions, except those marked as 5 min talks.
   </tr>
   <tr>
     <td class="tg-mlj0"><span style="font-weight:bold">11:00-12:30</span></td>
-    <td class="tg-ypnk" colspan="2"><span style="font-weight:bold">SESSION 2: Logic, Modeling, Verification, and Applications I</span> </td>
+    <td class="tg-ypnk" colspan="2"><span style="font-weight:bold">SESSION 2: </span><br><span style="font-weight:bold">Logic, Modeling, Verification, and Applications I</span> </td>
   </tr>
   <tr>
     <td class="tg-bk6j">1</td>
@@ -129,7 +129,7 @@ Talks are 10 min + 2 min questions, except those marked as 5 min talks.
   </tr>
   <tr>
     <td class="tg-mlj0"><span style="font-weight:bold">13:30-15:00</span></td>
-    <td class="tg-ypnk" colspan="2"><span style="font-weight:bold">SESSION 3: Logic, Modeling, Verification, and Applications II</span> </td>
+    <td class="tg-ypnk" colspan="2"><span style="font-weight:bold">SESSION 3: </span><br><span style="font-weight:bold">Logic, Modeling, Verification, and Applications II</span> </td>
   </tr>
   <tr>
     <td class="tg-bk6j">1</td>
@@ -167,7 +167,7 @@ Talks are 10 min + 2 min questions, except those marked as 5 min talks.
   </tr>
   <tr>
     <td class="tg-mlj0"><span style="font-weight:bold">15:30-16:50</span></td>
-    <td class="tg-ypnk" colspan="2"><span style="font-weight:bold">SESSION 4: Model-driven Security, Information Flow, and AI</span></td>
+    <td class="tg-ypnk" colspan="2"><span style="font-weight:bold">SESSION 4: </span><br><span style="font-weight:bold">Model-driven Security, Information Flow, and AI</span></td>
   </tr>
   <tr>
     <td class="tg-bk6j">1</td>
@@ -205,7 +205,7 @@ Talks are 10 min + 2 min questions, except those marked as 5 min talks.
   </tr>
   <tr>
     <td class="tg-ypnk"><span style="font-weight:bold">17:00-17:30</span></td>
-    <td class="tg-ypnk" colspan="2"><span style="font-weight:bold">SESSION 5:</span> </td>
+    <td class="tg-ypnk" colspan="2"><span style="font-weight:bold">SESSION 5:</span> <br>Keynote talk</td>
   </tr>
   <tr>
     <td class="tg-gc10"></td>
