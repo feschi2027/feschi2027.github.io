@@ -221,6 +221,6 @@ Talks are 10 min + 2 min questions, except those marked as 5 min talks.
 
 After the Workshop, we will have dinner at [Restaurant Waid](https://diewaid.ch/en) at Waidbadstrasse 55, Zurich.
 
-## How to get there
+### How to get there
 
 TBA
