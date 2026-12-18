@@ -30,10 +30,10 @@ The Workshop takes place on **Fri Jan 15, 2027**. We meet in **CAB G61**, which 
 .tg .tg-ypnk{border-width:1px;font-weight:bold}
 .tg .tg-gc10{border-width:1px}
 </style>
-<table class="tg" style="table-layout:fixed;width:1119px"><colgroup>
-<col style="width:87px">
-<col style="width:393px">
-<col style="width:639px">
+<table class="tg" style="table-layout:fixed;width:646px"><colgroup>
+<col style="width:50px">
+<col style="width:253px">
+<col style="width:343px">
 </colgroup>
 <thead>
   <tr>
