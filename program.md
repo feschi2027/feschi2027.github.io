@@ -23,14 +23,16 @@ Talks are 10 min + 2 min questions, except those marked as 5 min talks.
 .tg .tg-3max{border-width:1px 1px 0;vertical-align:bottom}
 .tg .tg-tk5q{border-width:0 1px;text-align:right}
 .tg .tg-smvg{border-width:0 1px}
+.tg .tg-smmt{border-width:0 1px 1px;text-align:right}
 .tg .tg-j66l{border-width:0 1px 1px}
+.tg .tg-ypnk{border-width:1px;font-weight:bold}
+.tg .tg-gc10{border-width:1px}
 .tg .tg-bk6j{border-width:1px 1px 0;text-align:right}
 .tg .tg-6171{border-width:1px 1px 0}
 .tg .tg-3wie{border-width:0 1px;text-align:right;vertical-align:bottom}
 .tg .tg-kc8g{border-width:0 1px;vertical-align:bottom}
+.tg .tg-e9du{border-width:1px 1px 1px 0;vertical-align:bottom}
 .tg .tg-g3ow{border-width:0 1px;font-weight:bold}
-.tg .tg-ypnk{border-width:1px;font-weight:bold}
-.tg .tg-gc10{border-width:1px}
 </style>
 <table class="tg" style="table-layout:fixed;width:499px"><colgroup>
 <col style="width:50px">
@@ -75,9 +77,13 @@ Talks are 10 min + 2 min questions, except those marked as 5 min talks.
     <td class="tg-smvg">The Philosophy of DY*</td>
   </tr>
   <tr>
-    <td class="tg-tk5q">6</td>
+    <td class="tg-smmt">6</td>
     <td class="tg-j66l">Adrian Perrig</td>
     <td class="tg-j66l">Availability and secrecy with purely symmetric functions (5 min talk)</td>
+  </tr>
+  <tr>
+    <td class="tg-ypnk">10:30-11:00</td>
+    <td class="tg-gc10" colspan="2"><span style="font-weight:bold">Coffee break</span></td>
   </tr>
   <tr>
     <td class="tg-mlj0"><span style="font-weight:bold">11:00-12:30</span></td>
@@ -114,13 +120,18 @@ Talks are 10 min + 2 min questions, except those marked as 5 min talks.
     <td class="tg-smvg">Mechanizing Transactional Anomalous Patterns for Weak <span style="font-style:var(--vg-font-style)">Isolation Levels</span></td>
   </tr>
   <tr>
-    <td class="tg-tk5q">7</td>
+    <td class="tg-smmt">7</td>
     <td class="tg-j66l"><span style="font-style:normal">Max Backhaus, Andras Mumm, Sven Wendler,</span> <span style="font-weight:bold;font-style:normal">Erika Abraham</span><span style="font-style:normal">, </span>Joan Espasa and Francesco Leofante</td>
     <td class="tg-j66l">Classical Frameworks for New Challenges: Solving the <span style="font-style:var(--vg-font-style)">Inventory Management Problem</span></td>
   </tr>
   <tr>
+    <td class="tg-gc10"><span style="font-weight:bold">12:30-13:30</span></td>
+    <td class="tg-gc10" colspan="2"><span style="font-weight:bold">Lunch break in food&amp;lab upstairs</span></td>
+  </tr>
+  <tr>
     <td class="tg-mlj0"><span style="font-weight:bold">13:30-15:00</span></td>
-    <td class="tg-mlj0" colspan="2"><span style="font-weight:bold">SESSION 3: Logic, Modeling, Verification, and Applications II</span> </td>
+    <td class="tg-mlj0"><span style="font-weight:bold">SESSION 3: Logic, Modeling, Verification, and Applications II</span> </td>
+    <td class="tg-e9du"></td>
   </tr>
   <tr>
     <td class="tg-bk6j">1</td>
@@ -148,9 +159,13 @@ Talks are 10 min + 2 min questions, except those marked as 5 min talks.
     <td class="tg-smvg">From Harbin with Love: Freezing MFOTL</td>
   </tr>
   <tr>
-    <td class="tg-tk5q">6</td>
+    <td class="tg-smmt">6</td>
     <td class="tg-j66l"><span style="font-style:normal">Konstantin Gegier and</span> <span style="font-weight:bold;font-style:normal">Ueli Maurer</span></td>
     <td class="tg-j66l">Bounded Liveness, Revisited</td>
+  </tr>
+  <tr>
+    <td class="tg-ypnk">15:00-15:30</td>
+    <td class="tg-gc10" colspan="2"><span style="font-weight:bold">Coffee break</span></td>
   </tr>
   <tr>
     <td class="tg-mlj0"><span style="font-weight:bold">15:30-16:50</span></td>
@@ -182,9 +197,13 @@ Talks are 10 min + 2 min questions, except those marked as 5 min talks.
     <td class="tg-kc8g"><span style="font-weight:normal">Agent modelling with reinforcement learning for complex scheduling problems</span></td>
   </tr>
   <tr>
-    <td class="tg-tk5q">6</td>
-    <td class="tg-smvg">Peter Thiemann</td>
-    <td class="tg-smvg">From Freiburg with Love (5 min talk)</td>
+    <td class="tg-smmt">6</td>
+    <td class="tg-j66l">Peter Thiemann</td>
+    <td class="tg-j66l">From Freiburg with Love (5 min talk)</td>
+  </tr>
+  <tr>
+    <td class="tg-ypnk">16:50-17:00</td>
+    <td class="tg-gc10" colspan="2"><span style="font-weight:bold">Short break</span></td>
   </tr>
   <tr>
     <td class="tg-ypnk"><span style="font-weight:bold">17:00-17:30</span></td>
