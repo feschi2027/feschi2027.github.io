@@ -13,10 +13,10 @@ The Workshop takes place on **Fri Jan 15, 2027**. We meet in **CAB G61**, which 
 
 <style>
 .tg{border-collapse:collapse}
-.tg td{border:0 solid black;font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;text-align:left;
-  vertical-align:top;word-break:normal}
-.tg th{border:0 solid black;font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;
+.tg td{border:0 solid black;font-family:Arial, sans-serif;font-size:14px;overflow:hidden;padding:10px 5px;
   text-align:left;vertical-align:top;word-break:normal}
+.tg th{border:0 solid black;font-family:Arial, sans-serif;font-size:14px;font-weight:normal;overflow:hidden;
+  padding:10px 5px;text-align:left;vertical-align:top;word-break:normal}
 .tg .tg-mlj0{border-width:1px;font-weight:bold;vertical-align:bottom}
 .tg .tg-3max{border-width:1px 1px 0;vertical-align:bottom}
 .tg .tg-tk5q{border-width:0 1px;text-align:right}
@@ -30,7 +30,12 @@ The Workshop takes place on **Fri Jan 15, 2027**. We meet in **CAB G61**, which 
 .tg .tg-ypnk{border-width:1px;font-weight:bold}
 .tg .tg-gc10{border-width:1px}
 </style>
-<table class="tg"><thead>
+<table class="tg" style="table-layout:fixed;width:1119px"><colgroup>
+<col style="width:87px">
+<col style="width:393px">
+<col style="width:639px">
+</colgroup>
+<thead>
   <tr>
     <th class="tg-mlj0"><span style="font-weight:bold">9:00-10:30</span></th>
     <th class="tg-mlj0" colspan="2"><span style="font-weight:bold">SESSION 1: Security Protocol Modeling and Verification</span></th>
@@ -157,7 +162,7 @@ The Workshop takes place on **Fri Jan 15, 2027**. We meet in **CAB G61**, which 
   <tr>
     <td class="tg-tk5q">2</td>
     <td class="tg-smvg">Manuel Clavel</td>
-    <td class="tg-smvg">MDE in the era of AI. If we were to develop ActionGUI<br>again, how would we do it?</td>
+    <td class="tg-smvg">MDE in the era of AI. If we were to develop ActionGUI <span style="font-style:var(--vg-font-style)">again, how would we do it?</span></td>
   </tr>
   <tr>
     <td class="tg-tk5q">3</td>
