@@ -18,27 +18,23 @@ We meet in CAB G61, which is located at Universitätsstrasse 6, in 8092 Zürich,
 .tg th{border:0 solid black;font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;
   text-align:left;vertical-align:top;word-break:normal}
 .tg .tg-mlj0{border-width:1px;font-weight:bold;vertical-align:bottom}
-.tg .tg-q9yy{border-width:1px 0 1px 1px;font-weight:bold;vertical-align:bottom}
-.tg .tg-e9du{border-width:1px 1px 1px 0;vertical-align:bottom}
 .tg .tg-3max{border-width:1px 1px 0;vertical-align:bottom}
 .tg .tg-tk5q{border-width:0 1px;text-align:right}
 .tg .tg-smvg{border-width:0 1px}
 .tg .tg-g3ow{border-width:0 1px;font-weight:bold}
+.tg .tg-j66l{border-width:0 1px 1px}
 .tg .tg-bk6j{border-width:1px 1px 0;text-align:right}
 .tg .tg-6171{border-width:1px 1px 0}
 .tg .tg-3wie{border-width:0 1px;text-align:right;vertical-align:bottom}
 .tg .tg-kc8g{border-width:0 1px;vertical-align:bottom}
 .tg .tg-itxz{border-width:1px 1px 0;font-weight:bold}
 .tg .tg-ypnk{border-width:1px;font-weight:bold}
-.tg .tg-q1zy{border-width:1px 0 1px 1px;font-weight:bold}
-.tg .tg-yjl2{border-width:1px 1px 1px 0}
 .tg .tg-gc10{border-width:1px}
 </style>
 <table class="tg"><thead>
   <tr>
     <th class="tg-mlj0"><span style="font-weight:bold">9:00-10:30</span></th>
-    <th class="tg-q9yy"><span style="font-weight:bold">SESSION 1: Security Protocol Modeling and Verification</span></th>
-    <th class="tg-e9du"></th>
+    <th class="tg-mlj0" colspan="2"><span style="font-weight:bold">SESSION 1: Security Protocol Modeling and Verification</span></th>
   </tr>
 </thead>
 <tbody>
@@ -74,13 +70,12 @@ We meet in CAB G61, which is located at Universitätsstrasse 6, in 8092 Zürich,
   </tr>
   <tr>
     <td class="tg-tk5q">6</td>
-    <td class="tg-smvg">Adrian Perrig</td>
-    <td class="tg-smvg">Availability and secrecy with purely symmetric functions (5 min talk)</td>
+    <td class="tg-j66l">Adrian Perrig</td>
+    <td class="tg-j66l">Availability and secrecy with purely symmetric functions (5 min talk)</td>
   </tr>
   <tr>
     <td class="tg-mlj0"><span style="font-weight:bold">11:00-12:30</span></td>
-    <td class="tg-q9yy"><span style="font-weight:bold">SESSION 2: Logic, Modeling, Verification, and Applications I</span> </td>
-    <td class="tg-e9du"></td>
+    <td class="tg-mlj0" colspan="2"><span style="font-weight:bold">SESSION 2: Logic, Modeling, Verification, and Applications I</span> </td>
   </tr>
   <tr>
     <td class="tg-bk6j">1</td>
@@ -114,13 +109,12 @@ We meet in CAB G61, which is located at Universitätsstrasse 6, in 8092 Zürich,
   </tr>
   <tr>
     <td class="tg-tk5q">7</td>
-    <td class="tg-smvg"><span style="font-style:normal">Max Backhaus, Andras Mumm, Sven Wendler,</span> <span style="font-weight:bold;font-style:normal">Erika Abraham</span><span style="font-style:normal">,</span><br><span style="font-style:normal">Joan Espasa and Francesco Leofante</span></td>
-    <td class="tg-smvg">Classical Frameworks for New Challenges: Solving the<br>Inventory Management Problem</td>
+    <td class="tg-j66l"><span style="font-style:normal">Max Backhaus, Andras Mumm, Sven Wendler,</span> <span style="font-weight:bold;font-style:normal">Erika Abraham</span><span style="font-style:normal">,</span><br><span style="font-style:normal">Joan Espasa and Francesco Leofante</span></td>
+    <td class="tg-j66l">Classical Frameworks for New Challenges: Solving the<br>Inventory Management Problem</td>
   </tr>
   <tr>
     <td class="tg-mlj0"><span style="font-weight:bold">13:30-15:00</span></td>
-    <td class="tg-q9yy"><span style="font-weight:bold">SESSION 3: Logic, Modeling, Verification, and Applications II</span> </td>
-    <td class="tg-e9du"></td>
+    <td class="tg-mlj0" colspan="2"><span style="font-weight:bold">SESSION 3: Logic, Modeling, Verification, and Applications II</span> </td>
   </tr>
   <tr>
     <td class="tg-bk6j">1</td>
@@ -149,13 +143,12 @@ We meet in CAB G61, which is located at Universitätsstrasse 6, in 8092 Zürich,
   </tr>
   <tr>
     <td class="tg-tk5q">6</td>
-    <td class="tg-smvg"><span style="font-style:normal">Konstantin Gegier and</span> <span style="font-weight:bold;font-style:normal">Ueli Maurer</span></td>
-    <td class="tg-smvg">Bounded Liveness, Revisited</td>
+    <td class="tg-j66l"><span style="font-style:normal">Konstantin Gegier and</span> <span style="font-weight:bold;font-style:normal">Ueli Maurer</span></td>
+    <td class="tg-j66l">Bounded Liveness, Revisited</td>
   </tr>
   <tr>
     <td class="tg-mlj0"><span style="font-weight:bold">15:30-16:50</span></td>
-    <td class="tg-q9yy"><span style="font-weight:bold">SESSION 4: Model-driven Security, Information Flow, and AI</span></td>
-    <td class="tg-e9du"></td>
+    <td class="tg-mlj0" colspan="2"><span style="font-weight:bold">SESSION 4: Model-driven Security, Information Flow, and AI</span></td>
   </tr>
   <tr>
     <td class="tg-bk6j">1</td>
@@ -189,8 +182,7 @@ We meet in CAB G61, which is located at Universitätsstrasse 6, in 8092 Zürich,
   </tr>
   <tr>
     <td class="tg-ypnk"><span style="font-weight:bold">17:00-17:30</span></td>
-    <td class="tg-q1zy"><span style="font-weight:bold">SESSION 5:</span> </td>
-    <td class="tg-yjl2"></td>
+    <td class="tg-ypnk" colspan="2"><span style="font-weight:bold">SESSION 5:</span> </td>
   </tr>
   <tr>
     <td class="tg-gc10"></td>
